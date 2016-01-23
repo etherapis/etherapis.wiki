@@ -4,6 +4,16 @@ This is a collection of logistics data for the distributed team.
 
 I've registered etherapis.io for this hackathon :) DNS was redirected to CloudFlare, I still have to create the Google Cloud Storage bucket to host the static website :) Will do that when we have something to start out with.
 
+### Demo server
+
+Currently we have a few demo endpoints running. These need to be moved to Google Compute Cloud eventually for reliability during the gala evaluations, but until then it runs on my home machine.
+
+ * Directly reachable GeoIP lookup service: http://demo.etherapis.io:8080/?ip=gophergala.com
+ * Directly reachable video streaming service: http://demo.etherapis.io:8081/elephants-dream.mp4
+
+ * Payment enabled GeoIP lookup service: http://demo.etherapis.io:8000/?ip=gophergala.com
+ * Payment enabled video streaming service: http://demo.etherapis.io:8001/elephants-dream.mp4
+
 ## Ethereum testnet account
 
  * Account: [0x0fc7f6a75688154168811937e4bc24296f8e4bcf](http://testnet.etherscan.io/address/0x0fc7f6a75688154168811937e4bc24296f8e4bcf)
