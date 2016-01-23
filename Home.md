@@ -1,3 +1,5 @@
+This is a collection of logistics data for the distributed team.
+
 ## Ethereum testnet account
 
  * Account: [0x0fc7f6a75688154168811937e4bc24296f8e4bcf](http://testnet.etherscan.io/address/0x0fc7f6a75688154168811937e4bc24296f8e4bcf)
