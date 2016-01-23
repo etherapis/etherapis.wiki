@@ -2,7 +2,7 @@ This is a collection of logistics data for the distributed team.
 
 ## Domain and hosting
 
-I've registered etherapis.io for this hackathon :) I'm still waiting for the name servers to be updated to cloudflare so that I can continue to set up a Google Cloud Storage backend for the static resources and a VM for the demo server.
+I've registered etherapis.io for this hackathon :) DNS was redirected to CloudFlare, I still have to create the Google Cloud Storage bucket to host the static website :) Will do that when we have something to start out with.
 
 ## Ethereum testnet account
 
