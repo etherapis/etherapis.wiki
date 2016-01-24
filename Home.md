@@ -9,9 +9,9 @@ I've registered etherapis.io for this hackathon :) DNS was redirected to CloudFl
 Currently we have a few demo endpoints running. These need to be moved to Google Compute Cloud eventually for reliability during the gala evaluations, but until then it runs on my home machine.
 
  * Direct GeoIP lookup: http://demo.etherapis.io:8080/?ip=gophergala.com
- * Direct video streaming: http://demo.etherapis.io:8081/elephants-dream.mp4
+ * Direct video streaming: http://demo.etherapis.io:8081/frag_bunny.mp4
  * Paywalled GeoIP lookup: http://demo.etherapis.io:8000/?ip=gophergala.com
- * Paywalled video streaming: http://demo.etherapis.io:8001/elephants-dream.mp4
+ * Paywalled video streaming: http://demo.etherapis.io:8001/frag_bunny.mp4
 
 ## Ethereum testnet account
 
